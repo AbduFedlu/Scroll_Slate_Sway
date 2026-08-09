@@ -1,0 +1,166 @@
+# rptui configuration file
+
+# default station for new sessions
+# changes made in app are saved to file and retained on restart
+# 0=Main, 1=Mellow, 2=Rock, 3=Globe, 42=Serenity, 5=Beyond, 945=KFAT (default: 0)
+channel = 5
+# 1=64k AAC, 2=128k AAC, 3=320k AAC, 4=FLAC (default: 3)
+bitrate = 3
+# display album art for each song
+# uses the best supported image protocol with auto fallback
+# kitty > iterm2 > sixel > unicode (default: true)
+show_album_art = true
+# save album art to file, useful for desktop/statusbar widgets (default: false)
+copy_album_art = false
+# file path for album art copy, needed if copy_album_art is true (default: /tmp/cover.jpg)
+album_art_path = '/tmp/cover.jpg'
+# directory for favorites metadata and audio files (default: XDG_CACHE_HOME/rptui/favorites)
+favorites_dir = '/home/abatu/.cache/rptui/favorites'
+# maximum favorites to save, to limit disk use
+# set to 999999 for effectively unlimited (default: 100)
+max_favorites = 100
+# minimum favorites to enable favorites mode
+# autoplay favorites while awaiting RP API response for uninterrupted playback
+# must be <= max_favorites (default: 10)
+min_favorites = 10
+# warn when skipping ahead of livestream without enough favorites
+# set to false to disable (default: true)
+show_skip_warning = true
+# custom colors.toml file path, takes priority over theme setting
+# fallback order: colors_file > theme > omarchy current theme > Catppuccin Mocha (default: '')
+colors_file = ''
+# built-in theme name
+# catppuccin-mocha, gruvbox-dark, dark-red, osaka-jade, synth, basic (default: '')
+theme = ''
+# use terminal's default background color (default: false)
+transparent_background = true 
+# disable all theming, use terminal's default colors (default: false)
+disable_theme = false
+# Discogs personal access token
+# enables artist images + higher API rate limits
+# get one at: https://www.discogs.com/settings/developers
+# alternative: set discogs_key + discogs_secret, or env vars DISCOGS_TOKEN / DISCOGS_KEY + DISCOGS_SECRET (default: '')
+discogs_token = ''
+# Discogs consumer key (developer app auth)
+# alternative to discogs_token, requires both key and secret (default: '')
+discogs_key = ''
+# Discogs consumer secret (developer app auth)
+# alternative to discogs_token, requires both key and secret (default: '')
+discogs_secret = ''
+# show desktop notifications on song changes (default: false)
+notifications_enabled = true 
+# include album art thumbnail in notifications (default: true)
+notifications_show_art = true
+# when authenticated, automatically download songs to local favorites
+# if your RP rating >= your My Paradise cutoff (chan_99_cutoff)
+# useful for keeping local favorites in sync with RP favorites (default: false)
+auto_download_rp_favorites = false
+# when authenticated, automatically blocklist songs rated at or below the threshold
+# threshold: rating value 1-4, songs rated <= threshold are blocked (default: false)
+auto_blocklist_rp_enabled = false
+# rating threshold for auto-blocklist (1-4, default: 3)
+# songs with your RP rating <= this value are automatically blocked
+auto_blocklist_rp_threshold = 3
+# enable automatic skipping of DJ speech at end of songs
+# if enabled without enough favorites (min_favorites), may cause brief gaps in playback at block boundaries
+skip_dj_segments = false
+# minimum confidence for speech detection (0.0-1.0, default: 0.88)
+dj_confidence = 0.88
+# extra seconds to add after detected speech for safe skipping (default: 0.5)
+dj_safety_buffer = 0.5
+# minimum speech segment duration in seconds to count as DJ talk (default: 10.0)
+dj_min_speech_duration = 10.0
+# UI layout mode
+# large: full layout with all elements (default)
+# medium: no bottom view (no playlist/lyrics/visualizer)
+# compact: no album art, no bottom view, mini footer
+# narrow: album art top-left, now playing below, mini footer (default: large)
+layout = 'large'
+# force a specific image protocol instead of auto-detecting
+# useful for testing or for terminals that don't support kitty
+# options: kitty, sixel, halfblocks, iterm2, or empty for auto-detect (default: '')
+force_protocol = ''
+
+# palette indices for cursor/accent/muted when disable_theme is true
+[terminal_palette]
+# palette index for cursor color (0-15, default: 2 = green)
+cursor = 2
+# palette index for accent color (0-15, default: 4 = blue)
+accent = 4
+# palette index for muted color (0-15, default: 8 = gray)
+muted = 8
+
+# Last.fm scrobbling
+# run 'rptui --lastfm-auth' once to obtain a session key
+[lastfm]
+# enable Last.fm scrobbling (default: false)
+enabled = false
+# obtained via 'rptui --lastfm-auth' (default: '')
+session_key = ''
+
+# ListenBrainz scrobbling
+# token found at: https://listenbrainz.org/profile/
+[listenbrainz]
+# enable ListenBrainz scrobbling (default: false)
+enabled = false
+# user token from https://listenbrainz.org/profile/ (default: '')
+token = ''
+
+# Lidarr music collection manager
+# shows artist/album monitoring status, opens Lidarr web UI
+# api_key from: Lidarr Settings > General
+[lidarr]
+# enable Lidarr integration (default: false)
+enabled = false
+# Lidarr base URL (e.g., http://localhost:8686)
+url = ''
+# Lidarr API key from Settings > General
+api_key = ''
+
+# audio visualizer settings
+[visualizer]
+# default visualizer mode
+# Bars, Braille, ClassicPeak, Wave, Stars, BrailleBars, Rain, Segmented, Binary (default: Bars)
+mode = 'Segmented'
+# song info overlay in fullscreen visualizer
+# fade, on, off (default: fade)
+show_info = 'fade'
+# seconds to show song info overlay (default: 5)
+info_duration = 5
+# use real audio capture
+# Linux: PipeWire (pw-record) or PulseAudio (parecord)
+# Windows: WASAPI loopback
+# macOS: not supported (default: true)
+real_audio = true
+
+# Radio Paradise account (optional)
+# enables user ratings, comments, favorites sync, and My Paradise channel
+# username: your RP account username
+# password: your RP account password (used to obtain session token)
+[rp_auth]
+# RP account username
+username = ''
+# RP account password (used to obtain session token)
+password = ''
+
+# audio output settings
+[audio]
+# audio server address for SSH audio forwarding
+# used with --audio-forward flag when running over SSH
+# works with both PulseAudio and PipeWire (via PulseAudio compatibility)
+# example: "tcp:localhost:4713" (with ssh -R 4713:127.0.0.1:4713 <host>)
+# example: "tcp:10.0.0.1:4713" (direct connection, local TCP listener required) (default: '')
+ssh_audio_server = ''
+
+# favorites jukebox mode
+# play your favorites in random order
+# min_faves: minimum favorites required (default: 20)
+# repeat: reshuffle and repeat after playing all (default: false)
+# crossfade_duration: seconds for volume crossfade between songs, 0=disabled (default: 3.0)
+[jukebox]
+# minimum favorites required to enable jukebox mode (default: 20)
+min_faves = 20
+# reshuffle and repeat after playing all favorites (default: false)
+repeat = false
+# seconds for pseudo-crossfade volume ramp between songs, 0=disabled (default: 3.0)
+crossfade_duration = 3.0
