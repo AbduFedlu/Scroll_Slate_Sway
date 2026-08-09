@@ -174,6 +174,7 @@ animations {
     bindsym Shift+Ctrl+p exec kitty -e btop
     bindsym $mod+Shift+e exec kitty -e yazi
     bindsym $mod+Shift+k exec kitty -e kew all
+    bindsym $mod+Shift+p exec kitty -e rptui
 
 
 
