@@ -43,7 +43,7 @@ abbr -a tar "tar -xvf"
 # ── System ──
 abbr -a pg 'ping -c 10 google.com'
 alias last-updated 'grep -i "full system upgrade" /var/log/pacman.log | tail -n 1'
-alias pwreset 'faillock --reset --user vyrx'
+alias pwreset 'faillock --reset --user $USER'
 alias cache 'du -sh /var/cache/pacman/pkg .cache/paru'
 alias folders 'du -h --max-depth=1'
 
@@ -55,8 +55,7 @@ alias cleanc 'sudo pacman -Sc && paru -Sc'
 
 # ── Pacman / Paru shortcuts ──
 abbr -a i sudo pacman -S
-abbr -a un "pacman -Qq | fzf --multi --preview 'pacman -Qi {1}' | xargs -ro sudo pacman -Rns
-" 
+abbr -a un "pacman -Qq | fzf --multi --preview 'pacman -Qi {1}' | xargs -ro sudo pacman -Rns"
 abbr -a p paru -S
 abbr -a up paru -Syu
 abbr -a t topgrade

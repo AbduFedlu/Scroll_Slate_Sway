@@ -1,0 +1,40 @@
+# Backups & editor swap files
+*.old
+*.bak
+*.bkkk*
+*.swp
+*~
+
+# Databases & caches
+*.sqlite
+*.sqlite3
+*.dat
+
+# Fish runtime state
+Config-folder/fish/fish_variables
+
+# fcitx runtime state
+Config-folder/fcitx/
+
+# kew runtime state
+Config-folder/kew/kewstaterc
+
+# KOReader caches, plugins, personal history, and sync credentials
+Config-folder/koreader/cache/
+Config-folder/koreader/data/
+Config-folder/koreader/plugins/
+Config-folder/koreader/help/
+Config-folder/koreader/history.lua
+Config-folder/koreader/docsettings*/
+Config-folder/koreader/settings/readest_covers/
+Config-folder/koreader/settings/lookup_history.lua
+Config-folder/koreader/settings/battery_stats.lua
+Config-folder/koreader/settings/bookshortcuts.lua
+Config-folder/koreader/settings/cloudstorage.lua
+Config-folder/koreader/settings/wallabag.lua
+Config-folder/koreader/settings/appstore.lua
+Config-folder/koreader/settings/appstore_installs.lua
+
+# OS metadata
+.DS_Store
+Thumbs.db

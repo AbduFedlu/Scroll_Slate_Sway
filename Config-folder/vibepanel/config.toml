@@ -69,7 +69,7 @@ outline_color = "accent"  # Per-widget outline color: "subtle" | "accent" | "for
 #
 [widgets.notifications]
 
- toast_position = "top-right"  
+ toast_position = "top-left"
 
 [widgets.tray]
 

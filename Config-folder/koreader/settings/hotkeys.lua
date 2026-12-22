@@ -1,4 +1,4 @@
--- /home/study/.config/koreader/settings/hotkeys.lua
+-- ~/.config/koreader/settings/hotkeys.lua
 return {
     ["hotkeys_fm"] = {
         ["alt_plus_d"] = {

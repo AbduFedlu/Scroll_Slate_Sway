@@ -1,2 +1,2 @@
--- /home/study/.config/koreader/settings/profiles.lua
+-- ~/.config/koreader/settings/profiles.lua
 return {}

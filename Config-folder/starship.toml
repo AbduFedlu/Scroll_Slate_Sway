@@ -1,5 +1,4 @@
-# Symphony by vyrx
-# Theme: Espresso Harmony
+# Based on Symphony by vyrx (https://github.com/vyrx-dev)
 
 "$schema" = 'https://starship.rs/config-schema.json'
 
@@ -9,15 +8,9 @@ format = """$hostname$directory$git_branch$git_status$character"""
 palette = "colors"
 
 [palettes.colors]
-# black-metal-theme
 primary = '#b3c7cc'       # directory, prompt
 secondary = '#9b8d7f'     # git branch
 error = '#653738'         # errors, git status (muted red)
-
-# espresso-theme
-# primary = '#e8b89a'       # directory, prompt 
-# secondary = '#C97A65'     # git branch
-# error = '#D4776B'         # errors, git status
 
 [hostname]
 ssh_only = true

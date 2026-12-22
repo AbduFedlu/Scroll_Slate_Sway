@@ -1,5 +1,0 @@
--- /home/study/.config/koreader/settings/appstore.lua
-return {
-    ["browser_state"] = "{\"min_stars\":0,\"owner\":\"\",\"search_text\":\"appearance\",\"search_in_readme\":false,\"sort_mode\":\"updated_desc\",\"scroll_offset\":{\"x\":0,\"y\":0},\"page\":1,\"kind\":\"plugin\"}",
-    ["status_text"] = "Cached 699 plugins.",
-}

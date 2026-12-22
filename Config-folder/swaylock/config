@@ -1,0 +1,30 @@
+# Slate theme matching Scroll (#718096 / #404552 / #121212) and Kitty
+ignore-empty-password
+show-failed-attempts
+font=JetBrainsMono Nerd Font
+font-size=16
+
+color=121212
+indicator-radius=80
+indicator-thickness=6
+indicator-caps-lock
+
+inside-color=121212
+inside-clear-color=121212
+inside-ver-color=121212
+inside-wrong-color=121212
+
+ring-color=404552
+ring-clear-color=9b8d7f
+ring-ver-color=7a9aaa
+ring-wrong-color=c45555
+
+key-hl-color=718096
+bs-hl-color=c45555
+line-color=121212
+separator-color=00000000
+
+text-color=f7fafc
+text-clear-color=f7fafc
+text-ver-color=f7fafc
+text-wrong-color=d47070

@@ -1,4 +1,4 @@
--- /home/study/.config/koreader/settings/appearance.lua
+-- ~/.config/koreader/settings/appearance.lua
 return {
     ["book_background_color_alt_night"] = true,
     ["book_background_color_fixed"] = true,

@@ -1,2 +1,2 @@
--- /home/study/.config/koreader/defaults.custom.lua
+-- ~/.config/koreader/defaults.custom.lua
 return {}

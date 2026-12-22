@@ -1,4 +1,4 @@
--- /home/study/.config/koreader/settings/gestures.lua
+-- ~/.config/koreader/settings/gestures.lua
 return {
     ["custom_multiswipes"] = {},
     ["gesture_fm"] = {

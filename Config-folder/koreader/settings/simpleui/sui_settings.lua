@@ -1,4 +1,4 @@
--- /home/study/.config/koreader/settings/simpleui/sui_settings.lua
+-- ~/.config/koreader/settings/simpleui/sui_settings.lua
 return {
     ["simpleui_bar_enabled"] = true,
     ["simpleui_bar_mode"] = "both",
@@ -131,50 +131,6 @@ return {
     ["simpleui_settings_migrated_v6"] = true,
     ["simpleui_settings_migrated_v7"] = true,
     ["simpleui_settings_migrated_v8"] = true,
-    ["simpleui_stale_books_v1"] = {
-        ["current_fp"] = "/home/study/Books/The Idiot.epub",
-        ["prefetched_data"] = {
-            ["/home/study/Books/Flowers For Algernon.epub"] = {
-                ["authors"] = "Daniel Keyes",
-                ["doc_pages"] = 289,
-                ["partial_md5_checksum"] = "db1668a73f824427c19f297033139d48",
-                ["percent"] = 0.089965397923875,
-                ["summary"] = {
-                    ["modified"] = "2026-08-09",
-                    ["status"] = "reading",
-                },
-                ["title"] = "Flowers For Algernon",
-            },
-            ["/home/study/Books/Self-Regulation and Ego Control.pdf"] = {
-                ["authors"] = "\0164<8=8AB@0B>@",
-                ["doc_pages"] = 463,
-                ["partial_md5_checksum"] = "3f12a79f7f1dcfcf1651f3c873645007",
-                ["percent"] = 0.025917926565875,
-                ["summary"] = {
-                    ["modified"] = "2026-08-09",
-                    ["status"] = "reading",
-                },
-                ["title"] = "Self-Regulation and Ego Control",
-            },
-            ["/home/study/Books/The Idiot.epub"] = {
-                ["authors"] = "Fyodor Dostoevsky\
-Richard Pevear\
-Larissa Volokhonsky",
-                ["doc_pages"] = 676,
-                ["partial_md5_checksum"] = "e97bbfcb9931587bdf5b24c3b7fc8bde",
-                ["percent"] = 0.22485207100592,
-                ["summary"] = {
-                    ["modified"] = "2026-08-09",
-                    ["status"] = "reading",
-                },
-                ["title"] = "The Idiot",
-            },
-        },
-        ["recent_fps"] = {
-            [1] = "/home/study/Books/Flowers For Algernon.epub",
-            [2] = "/home/study/Books/Self-Regulation and Ego Control.pdf",
-        },
-    },
     ["simpleui_statusbar_transparent"] = false,
     ["simpleui_streak_freeze_last_total_secs"] = 14070,
     ["simpleui_streak_freeze_time_secs"] = 13950,

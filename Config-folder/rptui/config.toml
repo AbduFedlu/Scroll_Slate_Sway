@@ -15,7 +15,7 @@ copy_album_art = false
 # file path for album art copy, needed if copy_album_art is true (default: /tmp/cover.jpg)
 album_art_path = '/tmp/cover.jpg'
 # directory for favorites metadata and audio files (default: XDG_CACHE_HOME/rptui/favorites)
-favorites_dir = '/home/abatu/.cache/rptui/favorites'
+favorites_dir = ''
 # maximum favorites to save, to limit disk use
 # set to 999999 for effectively unlimited (default: 100)
 max_favorites = 100

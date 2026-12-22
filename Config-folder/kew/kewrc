@@ -7,7 +7,7 @@
 
 [miscellaneous]
 
-path=/home/media/Music
+path=~/Music
 
 # Enable artist database, that provides clickable artists links in track view.
 useArtistsDb=1

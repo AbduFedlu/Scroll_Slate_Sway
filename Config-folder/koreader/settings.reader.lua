@@ -1,4 +1,4 @@
--- /home/study/.config/koreader/settings.reader.lua
+-- ~/.config/koreader/settings.reader.lua
 return {
     ["auto_save_settings_interval_minutes"] = 15,
     ["autoturn_distance"] = 1,
@@ -492,18 +492,9 @@ return {
             ["highlight_formatting"] = true,
         },
     },
-    ["extra_plugin_paths"] = {
-        [1] = "/home/study/.config/koreader/plugins/",
-    },
+    ["extra_plugin_paths"] = {},
     ["filemanagermenu_tab_index"] = 3,
-    ["folder_shortcuts"] = {
-        ["/home/study/Books"] = {
-            ["providers"] = {
-                ["home_dir"] = true,
-            },
-            ["time"] = 1786227326,
-        },
-    },
+    ["folder_shortcuts"] = {},
     ["folder_shortcuts_settings"] = {},
     ["footer"] = {
         ["align"] = "center",
@@ -563,7 +554,6 @@ return {
     ["ges_tap_interval_on_keyboard_ms"] = 0,
     ["highlight_dialog_position"] = "center",
     ["highlight_lighten_factor"] = 0.2,
-    ["home_dir"] = "/home/study/Books",
     ["httpinspector"] = {
         ["port"] = 8080,
     },
@@ -574,8 +564,6 @@ return {
     ["kopt_zoom_mode_genus"] = 4,
     ["kopt_zoom_mode_type"] = 2,
     ["last_migration_date"] = 20260623,
-    ["lastdir"] = "/home/study/Books",
-    ["lastfile"] = "/home/study/Downloads/AyuGram Desktop/Tafseer-As-Sadi-Volume-1-Juz-1-3.pdf",
     ["metadata_detail_font_size"] = 20,
     ["night_mode"] = true,
     ["page_turns_tap_zones"] = "default",
@@ -620,20 +608,6 @@ return {
     ["reader_footer_custom_text"] = "KOReader",
     ["reader_footer_custom_text_repetitions"] = "1",
     ["reader_footer_mode"] = 1,
-    ["readest_sync"] = {
-        ["access_token"] = "eyJhbGciOiJIUzI1NiIsImtpZCI6IndmZmlmMTY2VUE3QUw4eWoiLCJ0eXAiOiJKV1QifQ.eyJhYWwiOiJhYWwxIiwiYW1yIjpbeyJtZXRob2QiOiJwYXNzd29yZCIsInRpbWVzdGFtcCI6MTc4NjIzMDQ3MH1dLCJhcHBfbWV0YWRhdGEiOnsicHJvdmlkZXIiOiJnb29nbGUiLCJwcm92aWRlcnMiOlsiZ29vZ2xlIl19LCJhdWQiOiJhdXRoZW50aWNhdGVkIiwiZW1haWwiOiJhYmR1ZmVkbHU3OEBnbWFpbC5jb20iLCJleHAiOjE3ODY4MzUyNzAsImlhdCI6MTc4NjIzMDQ3MCwiaXNfYW5vbnltb3VzIjpmYWxzZSwiaXNzIjoiaHR0cHM6Ly92YnN5eGZ1c2pqcWR4a2pxbHlzYy5zdXBhYmFzZS5jby9hdXRoL3YxIiwicGhvbmUiOiIiLCJwbGFuIjoiZnJlZSIsInJvbGUiOiJhdXRoZW50aWNhdGVkIiwic2Vzc2lvbl9pZCI6IjBlZDQxNmFkLTIxOTctNDljZC1iMzJkLWQwOGUzYmU2MGYxYiIsInN0b3JhZ2VfcHVyY2hhc2VkX2J5dGVzIjowLCJzdG9yYWdlX3VzYWdlX2J5dGVzIjoxMjg3NjA2OTcsInN1YiI6IjA0ZGRhZWM4LTY1ZWEtNGNhZS1iMmU0LTdkOTMwMDhiOTRhOCIsInVzZXJfbWV0YWRhdGEiOnsiYXZhdGFyX3VybCI6Imh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL0FDZzhvY0lJQ0JmQWV2WGFvZTlhZDIydWRDekZzME9QUThfYzY3bWVGRHM1RXUxbUczck1OdHc9czk2LWMiLCJlbWFpbCI6ImFiZHVmZWRsdTc4QGdtYWlsLmNvbSIsImVtYWlsX3ZlcmlmaWVkIjp0cnVlLCJmdWxsX25hbWUiOiJNZXRoYW1waGV0YW1pbmUiLCJpc3MiOiJodHRwczovL2FjY291bnRzLmdvb2dsZS5jb20iLCJuYW1lIjoiTWV0aGFtcGhldGFtaW5lIiwicGhvbmVfdmVyaWZpZWQiOmZhbHNlLCJwaWN0dXJlIjoiaHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSUlDQmZBZXZYYW9lOWFkMjJ1ZEN6RnMwT1BROF9jNjdtZUZEczVFdTFtRzNyTU50dz1zOTYtYyIsInByb3ZpZGVyX2lkIjoiMTA0MTMzNDczMjA2MDEyODEzMjI2Iiwic3ViIjoiMTA0MTMzNDczMjA2MDEyODEzMjI2In19.y9_sPVjyyIxSXSkLTAvMGQ2XeF5_Q1BH8kAHbJ_Dnbs",
-        ["auto_sync"] = true,
-        ["expires_at"] = 1786835270,
-        ["expires_in"] = 604800,
-        ["refresh_token"] = "iybm43r5bgzf",
-        ["stats_pull_cursor"] = 1786230431224,
-        ["stats_push_cursor"] = 1786230417,
-        ["supabase_anon_key"] = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZic3l4ZnVzampxZHhranFseXNjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3MzQxMjM2NzEsImV4cCI6MjA0OTY5OTY3MX0.3U5Uqaou_1SgrVe1eo9rApc0uKjqhpQdUXhvwUHmUfg",
-        ["supabase_url"] = "https://readest.supabase.co",
-        ["user_email"] = "abdufedlu78@gmail.com",
-        ["user_id"] = "04ddaec8-65ea-4cae-b2e4-7d93008b94a8",
-        ["user_name"] = "abdufedlu78@gmail.com",
-    },
     ["readtimer"] = {},
     ["screen_dpi"] = 120,
     ["scroll_method"] = "classic",
